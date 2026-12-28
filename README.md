@@ -1,2 +1,42 @@
-# ashii-iii
+<h1 align="center">Hi, I'm Ashi Saxena 👋</h1>
+<p align="center"><strong>Computer Science (AI) Undergraduate · Machine Learning · Agentic AI</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/ashi-saxena-1a3379372/">LinkedIn</a></p>
 
+## About me
+
+I'm pursuing a B.Tech in Computer Science and Engineering (Artificial Intelligence) at Manipal Institute of Technology, Bengaluru (Class of 2027).
+
+I'm interested in building AI systems that are useful, explainable and reliable, from machine learning models and vector search to tool-using LLM agents.
+
+- Previously interned at **U. R. Rao Satellite Centre (URSC), ISRO**, working on visual similarity retrieval.
+- Currently exploring **agentic AI, retrieval-augmented generation (RAG), and practical AI engineering**.
+
+## Projects
+
+| Project | Overview | Tech stack |
+| --- | --- | --- |
+| **Feedback-to-Product-Opportunity Agent** | Tool-using LLM agent that analyzes 2,000+ app reviews and produces evidence-backed product recommendations with output guardrails. | Python, FAISS, K-Means, Pydantic |
+| **MarketVision** | Hybrid CNN-LSTM for financial time-series pattern recognition, incorporating Grad-CAM for model interpretability. | TensorFlow, Keras, Python |
+| **Online News Popularity Prediction** | Regression models for predicting article popularity on 39,644 news articles, compared using held-out evaluation metrics. | Scikit-learn, Pandas, NumPy |
+| **Wheat Export Trend Clustering** | Uses PCA and unsupervised learning to identify country-level wheat export patterns. | PCA, K-Means, Hierarchical Clustering |
+| **Paper Atlas** · In development | Collaborative AI research paper discovery and exploration project focused on semantic retrieval and grounded question answering. | Python, RAG, Vector Search |
+
+## Internship experience
+
+**U. R. Rao Satellite Centre (URSC), ISRO** · July–August 2026
+
+Developed a prototype for visual similarity retrieval using DINOv2 image embeddings and FAISS vector search, with an emphasis on retrieval performance and usability.
+
+## Technical skills
+
+| Area | Skills |
+| --- | --- |
+| **Programming** | Python, SQL, Java (foundational) |
+| **Machine learning** | Scikit-learn, TensorFlow, Keras, regression, clustering, CNNs, LSTMs |
+| **AI systems** | FAISS, DINOv2, sentence embeddings, LLM tool calling, output guardrails |
+| **Data analysis** | Pandas, NumPy, Matplotlib, PCA |
+| **Tools** | Git, GitHub, Jupyter Notebook, Gradio |
+
+---
+
+Thanks for visiting my profile!
