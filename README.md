@@ -18,8 +18,8 @@ I'm interested in building AI systems that are useful, explainable and reliable,
 | **[Visual Similarity Retrieval](https://github.com/ashii-iii/visual-similarity-retrieval)** | Internship project: DINOv2 image embeddings and FAISS top-K similarity search. Includes the shareable pipeline and a Gradio demo. | PyTorch, DINOv2, FAISS, Python |
 | **Feedback-to-Product-Opportunity Agent** | Tool-using LLM agent that analyzes 2,000+ app reviews and produces evidence-backed product recommendations with output guardrails. | Python, FAISS, K-Means, Pydantic |
 | **MarketVision** | Hybrid CNN-LSTM for financial time-series pattern recognition, incorporating Grad-CAM for model interpretability. | TensorFlow, Keras, Python |
-| **Online News Popularity Prediction** | Regression models for predicting article popularity on 39,644 news articles, compared using held-out evaluation metrics. | Scikit-learn, Pandas, NumPy |
-| **Wheat Export Trend Clustering** | Uses PCA and unsupervised learning to identify country-level wheat export patterns. | PCA, K-Means, Hierarchical Clustering |
+| **[Online News Popularity Prediction](https://github.com/ashii-iii/Online-News-Popularity-Prediction)** | Regression models predicting article shares on 39,644 news articles; compares Linear, Ridge and Random Forest. | Scikit-learn, Pandas, NumPy |
+| **[Wheat Sales Trend Clustering](https://github.com/ashii-iii/Wheat-Sales-Clustering)** | PCA and unsupervised clustering of 207 countries across 18 years; two components retain 97.74% of variance. | PCA, K-Means, Hierarchical Clustering |
 | **Paper Atlas** · In development | Collaborative AI research paper discovery and exploration project focused on semantic retrieval and grounded question answering. | Python, RAG, Vector Search |
 
 ## Internship experience
