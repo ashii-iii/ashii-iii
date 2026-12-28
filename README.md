@@ -1,43 +1,23 @@
-<h1 align="center">Hi, I'm Ashi Saxena 👋</h1>
-<p align="center"><strong>Computer Science (AI) Undergraduate · Machine Learning · Agentic AI</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/ashi-saxena-1a3379372/">LinkedIn</a></p>
+# Hi, I'm Ashi 👋
 
-## About me
+I'm a B.Tech CSE (AI) student at Manipal Institute of Technology, Bengaluru (2027 batch). I'm interested in machine learning, deep learning and building AI applications. I mainly work with Python and I'm currently learning more about RAG and AI agents.
 
-I'm pursuing a B.Tech in Computer Science and Engineering (Artificial Intelligence) at Manipal Institute of Technology, Bengaluru (Class of 2027).
+I interned at U. R. Rao Satellite Centre (URSC), ISRO from July to August 2026, where I worked on image similarity search using DINOv2 and FAISS.
 
-I'm interested in building AI systems that are useful, explainable and reliable, from machine learning models and vector search to tool-using LLM agents.
+## My projects
 
-- Previously interned at **U. R. Rao Satellite Centre (URSC), ISRO**, working on visual similarity retrieval.
-- Currently exploring **agentic AI, retrieval-augmented generation (RAG), and practical AI engineering**.
+- [**Visual Similarity Retrieval**](https://github.com/ashii-iii/visual-similarity-retrieval) — My internship project. Given an image of an engineering drawing, it finds similar drawings using embeddings and vector search.
+- [**Online News Popularity Prediction**](https://github.com/ashii-iii/Online-News-Popularity-Prediction) — Compared Linear Regression, Ridge and Random Forest to predict the number of shares of news articles.
+- [**Wheat Sales Clustering**](https://github.com/ashii-iii/Wheat-Sales-Clustering) — Used PCA and K-Means to study wheat sales patterns across 207 countries over 18 years.
 
-## Projects
+I've also worked on MarketVision (financial time-series prediction using CNN-LSTM) and an LLM agent that finds product opportunities from app reviews. I'm currently working on Paper Atlas, a research paper search project.
 
-| Project | Overview | Tech stack |
-| --- | --- | --- |
-| **[Visual Similarity Retrieval](https://github.com/ashii-iii/visual-similarity-retrieval)** | Internship project: DINOv2 image embeddings and FAISS top-K similarity search. Includes the shareable pipeline and a Gradio demo. | PyTorch, DINOv2, FAISS, Python |
-| **Feedback-to-Product-Opportunity Agent** | Tool-using LLM agent that analyzes 2,000+ app reviews and produces evidence-backed product recommendations with output guardrails. | Python, FAISS, K-Means, Pydantic |
-| **MarketVision** | Hybrid CNN-LSTM for financial time-series pattern recognition, incorporating Grad-CAM for model interpretability. | TensorFlow, Keras, Python |
-| **[Online News Popularity Prediction](https://github.com/ashii-iii/Online-News-Popularity-Prediction)** | Regression models predicting article shares on 39,644 news articles; compares Linear, Ridge and Random Forest. | Scikit-learn, Pandas, NumPy |
-| **[Wheat Sales Trend Clustering](https://github.com/ashii-iii/Wheat-Sales-Clustering)** | PCA and unsupervised clustering of 207 countries across 18 years; two components retain 97.74% of variance. | PCA, K-Means, Hierarchical Clustering |
-| **Paper Atlas** · In development | Collaborative AI research paper discovery and exploration project focused on semantic retrieval and grounded question answering. | Python, RAG, Vector Search |
+## Technologies I use
 
-## Internship experience
+- Python, SQL, basic Java
+- TensorFlow, Keras, Scikit-learn
+- Pandas, NumPy, Matplotlib
+- DINOv2, FAISS, Gradio
+- Jupyter Notebook, Google Colab, Git and GitHub
 
-**U. R. Rao Satellite Centre (URSC), ISRO** · July–August 2026
-
-Developed a prototype for visual similarity retrieval using DINOv2 image embeddings and FAISS vector search, with an emphasis on retrieval performance and usability.
-
-## Technical skills
-
-| Area | Skills |
-| --- | --- |
-| **Programming** | Python, SQL, Java (foundational) |
-| **Machine learning** | Scikit-learn, TensorFlow, Keras, regression, clustering, CNNs, LSTMs |
-| **AI systems** | FAISS, DINOv2, sentence embeddings, LLM tool calling, output guardrails |
-| **Data analysis** | Pandas, NumPy, Matplotlib, PCA |
-| **Tools** | Git, GitHub, Jupyter Notebook, Gradio |
-
----
-
-Thanks for visiting my profile!
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ashi-saxena-1a3379372/)
