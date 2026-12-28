@@ -15,6 +15,7 @@ I'm interested in building AI systems that are useful, explainable and reliable,
 
 | Project | Overview | Tech stack |
 | --- | --- | --- |
+| **[Visual Similarity Retrieval](https://github.com/ashii-iii/visual-similarity-retrieval)** | Internship project: DINOv2 image embeddings and FAISS top-K similarity search. Includes the shareable pipeline and a Gradio demo. | PyTorch, DINOv2, FAISS, Python |
 | **Feedback-to-Product-Opportunity Agent** | Tool-using LLM agent that analyzes 2,000+ app reviews and produces evidence-backed product recommendations with output guardrails. | Python, FAISS, K-Means, Pydantic |
 | **MarketVision** | Hybrid CNN-LSTM for financial time-series pattern recognition, incorporating Grad-CAM for model interpretability. | TensorFlow, Keras, Python |
 | **Online News Popularity Prediction** | Regression models for predicting article popularity on 39,644 news articles, compared using held-out evaluation metrics. | Scikit-learn, Pandas, NumPy |
